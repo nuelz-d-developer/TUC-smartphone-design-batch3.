@@ -1,0 +1,1161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smartphone Graphic Design – Batch 3 | The Unusual Creative</title>
+    <style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        background-color: #FFFFFF;
+        color: #1A1A1A;
+        line-height: 1.5;
+        -webkit-font-smoothing: antialiased;
+    }
+
+    /* ===== VARIABLES ===== */
+    :root {
+        --navy: #0B1A33;
+        --red: #E32119;
+        --orange: #F59E0B;
+        --light-bg: #F8F9FC;
+        --text-dark: #1A1A1A;
+        --text-light: #FFFFFF;
+        --border-light: #E5E7EB;
+        --container-padding: 1.5rem;
+        --section-spacing: 4rem;
+    }
+
+    /* ===== CONTAINER ===== */
+    .container {
+        max-width: 1280px;
+        margin: 0 auto;
+        padding: 0 var(--container-padding);
+        width: 100%;
+    }
+
+    /* ===== TYPOGRAPHY ===== */
+    h1, h2, h3 {
+        font-weight: 600;
+        line-height: 1.2;
+    }
+
+    .section-title {
+        font-size: 2rem; /* 32px base */
+        margin-bottom: 1.5rem;
+    }
+    .section-title.navy { color: var(--navy); }
+    .section-title.red { color: var(--red); }
+    .section-title.white { color: white; }
+
+    /* ===== BUTTONS ===== */
+    .btn {
+        display: inline-block;
+        background-color: var(--red);
+        color: white;
+        text-decoration: none;
+        padding: 0.875rem 2rem;
+        font-size: 1rem;
+        font-weight: 600;
+        border-radius: 4px;
+        border: none;
+        cursor: pointer;
+        transition: background-color 0.2s;
+        box-shadow: 0 4px 12px rgba(227, 33, 25, 0.3);
+        text-align: center;
+        width: 100%; /* Full width on mobile */
+    }
+    .btn:hover { background-color: #B31A14; }
+    .btn-outline {
+        background-color: transparent;
+        color: var(--navy);
+        border: 2px solid var(--navy);
+        box-shadow: none;
+    }
+    .btn-outline:hover {
+        background-color: var(--navy);
+        color: white;
+    }
+    .btn-whatsapp {
+        background-color: #25D366;
+        border-color: #25D366;
+        box-shadow: 0 4px 12px rgba(37, 211, 102, 0.3);
+    }
+    .btn-whatsapp:hover { background-color: #1DA858; }
+
+    /* ===== HEADER ===== */
+    .header {
+        padding: 1.5rem 0;
+        border-bottom: 1px solid var(--border-light);
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 1rem;
+    }
+    .logo img {
+        max-height: 90px;
+        width: auto;
+        display: block;
+    }
+    .batch-badge {
+        background-color: var(--orange);
+        color: var(--navy);
+        padding: 0.5rem 1rem;
+        border-radius: 40px;
+        font-weight: 600;
+        font-size: 0.875rem;
+        white-space: nowrap;
+    }
+
+    /* ===== HERO ===== */
+    .hero {
+        padding: 3rem 0 2.5rem;
+    }
+    .hero-tagline {
+        font-size: 1rem;
+        font-weight: 500;
+        color: var(--red);
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        margin-bottom: 1rem;
+    }
+    .hero h1 {
+        font-size: 2.5rem; /* 40px */
+        font-weight: 700;
+        letter-spacing: -0.5px;
+        margin-bottom: 1.5rem;
+        color: var(--navy);
+    }
+    .hero h1 span { color: var(--red); }
+    .hero-subhead {
+        font-size: 1.25rem;
+        color: #4A4A4A;
+        margin-bottom: 2rem;
+    }
+    .quiet-authority {
+        border-left: 4px solid var(--red);
+        padding-left: 1.25rem;
+        font-size: 1rem;
+        color: #6B7280;
+        margin-bottom: 2.5rem;
+    }
+
+    /* ===== PROBLEM SECTION ===== */
+    .problem-section {
+        background-color: var(--navy);
+        color: white;
+        padding: 3rem 0;
+        margin: 0 calc(var(--container-padding) * -1);
+        padding-left: var(--container-padding);
+        padding-right: var(--container-padding);
+        width: 100vw;
+        position: relative;
+        left: 50%;
+        right: 50%;
+        margin-left: -50vw;
+        margin-right: -50vw;
+    }
+    .problem-grid {
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
+    }
+    .problem-content h2 {
+        font-size: 2rem;
+        font-weight: 700;
+        margin-bottom: 1.5rem;
+    }
+    .problem-content h2 span { color: var(--red); }
+    .problem-content p { font-size: 1rem; color: #E5E7EB; }
+    .problem-image {
+        border-radius: 8px;
+        overflow: hidden;
+        box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+    }
+    .problem-image img {
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+
+    /* ===== SYSTEM INTRO ===== */
+    .system-intro {
+        padding: 3rem 0;
+        text-align: center;
+    }
+    .system-intro p {
+        font-size: 1.125rem;
+        color: #4A4A4A;
+        margin-top: 1.5rem;
+    }
+
+    /* ===== TWO-PHASE ===== */
+    .phase-grid {
+        display: flex;
+        flex-direction: column;
+        gap: 1.5rem;
+        margin: 2rem 0;
+    }
+    .phase-card {
+        background-color: white;
+        border: 1px solid var(--border-light);
+        border-radius: 8px;
+        overflow: hidden;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    }
+    .phase-image img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+    }
+    .phase-content {
+        padding: 1.5rem;
+    }
+    .phase-number {
+        font-size: 0.875rem;
+        font-weight: 600;
+        color: var(--orange);
+        text-transform: uppercase;
+        letter-spacing: 1px;
+    }
+    .phase-title {
+        font-size: 1.5rem;
+        font-weight: 700;
+        color: var(--navy);
+        margin: 0.5rem 0 1rem;
+    }
+    .phase-list {
+        list-style: none;
+        margin-top: 1.5rem;
+    }
+    .phase-list li {
+        padding-left: 1.5rem;
+        position: relative;
+        margin-bottom: 0.75rem;
+        color: #4A4A4A;
+        font-size: 0.95rem;
+    }
+    .phase-list li::before {
+        content: "•";
+        color: var(--red);
+        font-size: 1.5rem;
+        position: absolute;
+        left: 0;
+        top: -0.25rem;
+    }
+
+    /* ===== FOCUS AREAS ===== */
+    .focus-section {
+        background-color: var(--navy);
+        color: white;
+        padding: 3rem 0;
+        margin: 0 calc(var(--container-padding) * -1);
+        padding-left: var(--container-padding);
+        padding-right: var(--container-padding);
+        width: 100vw;
+        position: relative;
+        left: 50%;
+        right: 50%;
+        margin-left: -50vw;
+        margin-right: -50vw;
+    }
+    .focus-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 1rem;
+        margin: 2rem 0;
+    }
+    .focus-item {
+        font-size: 1rem;
+        display: flex;
+        align-items: flex-start;
+        gap: 0.75rem;
+    }
+    .focus-item::before {
+        content: "•";
+        color: var(--red);
+        font-size: 1.75rem;
+        font-weight: bold;
+        line-height: 1;
+    }
+    .bonus-box {
+        background-color: rgba(255,255,255,0.1);
+        border-left: 4px solid var(--orange);
+        padding: 1.5rem;
+        border-radius: 4px;
+        font-size: 0.95rem;
+        margin-top: 2rem;
+    }
+
+    /* ===== TESTIMONIALS ===== */
+    .testimonials {
+        padding: 3rem 0;
+    }
+    .testimonial-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+        margin-top: 2rem;
+    }
+    .testimonial-card {
+        background-color: white;
+        border: 1px solid var(--border-light);
+        border-radius: 8px;
+        padding: 1.5rem;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    }
+    .testimonial-text {
+        font-size: 0.95rem;
+        line-height: 1.6;
+        color: #2A2A2A;
+        margin-bottom: 1.5rem;
+        white-space: pre-line;
+    }
+    .testimonial-author {
+        font-weight: 600;
+        color: var(--navy);
+    }
+    .testimonial-batch {
+        color: var(--red);
+        font-size: 0.875rem;
+        font-weight: 500;
+    }
+
+    /* ===== WHO IT'S FOR ===== */
+    .who-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+        margin: 2rem 0;
+    }
+    .who-card {
+        background-color: var(--light-bg);
+        padding: 1.5rem;
+        border-radius: 8px;
+        border-bottom: 4px solid var(--red);
+    }
+    .who-card h3 {
+        font-size: 1.25rem;
+        color: var(--navy);
+        margin-bottom: 0.75rem;
+    }
+    .who-card p { color: #4A4A4A; font-size: 0.95rem; }
+
+    /* ===== PRICING ===== */
+    .pricing-cards {
+        display: flex;
+        flex-direction: column;
+        gap: 1.5rem;
+        margin: 2rem 0;
+    }
+    .pricing-card {
+        padding: 2rem;
+        background-color: white;
+        border: 1px solid var(--border-light);
+        border-radius: 8px;
+    }
+    .pricing-card.featured {
+        border: 2px solid var(--red);
+        box-shadow: 0 8px 24px rgba(227, 33, 25, 0.15);
+    }
+    .pricing-period {
+        font-size: 0.875rem;
+        text-transform: uppercase;
+        color: #6B7280;
+        letter-spacing: 1px;
+    }
+    .pricing-price {
+        font-size: 2.5rem;
+        font-weight: 700;
+        color: var(--navy);
+        margin: 0.5rem 0 0.25rem;
+    }
+    .pricing-usd { color: #6B7280; margin-bottom: 1rem; font-size: 0.95rem; }
+    .pricing-dates {
+        background-color: #F3F4F6;
+        padding: 0.5rem 1rem;
+        border-radius: 40px;
+        display: inline-block;
+        margin-bottom: 1.5rem;
+        font-weight: 500;
+        font-size: 0.9rem;
+    }
+
+    /* ===== COUNTDOWN ===== */
+    .countdown-container {
+        background-color: var(--navy);
+        color: white;
+        padding: 2rem;
+        border-radius: 8px;
+        text-align: center;
+        margin: 2rem 0;
+        border-bottom: 4px solid var(--orange);
+    }
+    .countdown-title {
+        font-size: 1rem;
+        color: #9CA3AF;
+        margin-bottom: 1rem;
+    }
+    .countdown-timer {
+        font-size: 2.25rem;
+        font-weight: 600;
+        letter-spacing: 2px;
+        line-height: 1.2;
+    }
+    .countdown-labels {
+        display: flex;
+        justify-content: center;
+        gap: 1rem;
+        margin-top: 1rem;
+        color: #9CA3AF;
+        text-transform: uppercase;
+        font-size: 0.75rem;
+    }
+
+    /* ===== PAYMENT SECTION ===== */
+    .payment-section {
+        background-color: var(--light-bg);
+        padding: 2rem;
+        border-radius: 8px;
+        margin: 2rem 0;
+        border: 1px solid var(--border-light);
+    }
+    .payment-title {
+        font-size: 1.5rem;
+        font-weight: 600;
+        color: var(--navy);
+        margin-bottom: 1.5rem;
+    }
+    .bank-details {
+        background-color: white;
+        padding: 1.5rem;
+        border-left: 4px solid var(--red);
+        border-radius: 4px;
+        margin: 1.5rem 0;
+        font-size: 0.95rem;
+        word-break: break-word;
+    }
+    .bank-details p { margin-bottom: 0.5rem; }
+    .whatsapp-box {
+        background-color: white;
+        padding: 1.5rem;
+        border-radius: 4px;
+        border: 1px solid var(--border-light);
+        margin-top: 1.5rem;
+    }
+
+    /* ===== INSTRUCTOR ===== */
+    .instructor-card {
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
+        background-color: var(--light-bg);
+        padding: 2rem;
+        border-radius: 8px;
+        margin: 2rem 0;
+    }
+    .instructor-name {
+        font-size: 2rem;
+        font-weight: 700;
+        color: var(--navy);
+    }
+    .instructor-title {
+        color: var(--red);
+        font-size: 1rem;
+        font-weight: 500;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        margin: 0.5rem 0 1rem;
+    }
+    .instructor-bio { font-size: 1rem; line-height: 1.6; }
+    .instructor-image {
+        border-radius: 8px;
+        overflow: hidden;
+        border: 4px solid var(--red);
+    }
+    .instructor-image img {
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+
+    /* ===== FAQ ===== */
+    .faq-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+        margin: 2rem 0;
+    }
+    .faq-question {
+        font-size: 1.125rem;
+        font-weight: 600;
+        color: var(--navy);
+        margin-bottom: 0.5rem;
+    }
+    .faq-answer { color: #4A4A4A; font-size: 0.95rem; }
+
+    /* ===== FINAL CTA ===== */
+    .final-cta {
+        text-align: center;
+        padding: 3rem 0;
+    }
+    .final-cta h2 {
+        font-size: 2rem;
+        color: var(--navy);
+        margin-bottom: 1rem;
+    }
+    .final-cta p {
+        font-size: 1.125rem;
+        color: #4A4A4A;
+        margin-bottom: 2rem;
+    }
+    .final-cta .btn {
+        font-size: 1.125rem;
+        padding: 1rem 2.5rem;
+        width: auto; /* Auto width on larger screens */
+    }
+
+    /* ===== FOOTER ===== */
+    .footer {
+        padding: 2rem 0;
+        border-top: 1px solid var(--border-light);
+        color: #6B7280;
+        font-size: 0.875rem;
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        gap: 1rem;
+    }
+
+    /* ===== MEDIA QUERIES (Progressive Enhancement) ===== */
+
+    /* Tablet (min-width: 640px) */
+    @media (min-width: 640px) {
+        :root {
+            --container-padding: 2rem;
+            --section-spacing: 5rem;
+        }
+        .btn {
+            width: auto; /* Buttons auto width on larger screens */
+        }
+        .hero h1 {
+            font-size: 3rem;
+        }
+        .section-title {
+            font-size: 2.25rem;
+        }
+        .phase-grid {
+            flex-direction: row;
+            flex-wrap: wrap;
+        }
+        .phase-card {
+            flex: 1 1 calc(50% - 0.75rem);
+        }
+        .focus-grid {
+            grid-template-columns: repeat(2, 1fr);
+        }
+        .testimonial-grid {
+            grid-template-columns: repeat(2, 1fr);
+        }
+        .testimonial-card.long {
+            grid-column: span 2;
+        }
+        .who-grid {
+            grid-template-columns: repeat(2, 1fr);
+        }
+        .pricing-cards {
+            flex-direction: row;
+        }
+        .pricing-card {
+            flex: 1;
+        }
+        .faq-grid {
+            grid-template-columns: repeat(2, 1fr);
+        }
+        .footer {
+            flex-direction: row;
+            justify-content: space-between;
+            text-align: left;
+        }
+    }
+
+    /* Desktop (min-width: 768px) */
+    @media (min-width: 768px) {
+        .hero h1 {
+            font-size: 3.5rem;
+        }
+        .problem-grid {
+            flex-direction: row;
+            align-items: center;
+        }
+        .problem-content h2 {
+            font-size: 2.5rem;
+        }
+        .phase-grid {
+            flex-wrap: nowrap;
+        }
+        .phase-card {
+            flex: 1;
+        }
+        .instructor-card {
+            flex-direction: row;
+            align-items: center;
+        }
+        .instructor-content {
+            flex: 2;
+        }
+        .instructor-image {
+            flex: 1;
+        }
+    }
+
+    /* Large Desktop (min-width: 1024px) */
+    @media (min-width: 1024px) {
+        :root {
+            --container-padding: 2rem;
+        }
+        .hero h1 {
+            font-size: 4rem;
+        }
+        .section-title {
+            font-size: 2.5rem;
+        }
+        .countdown-timer {
+            font-size: 3rem;
+        }
+    }
+    /* ===== OVERFLOW FIXES ===== */
+html, body {
+    overflow-x: hidden;
+    width: 100%;
+}
+
+/* Fix full-width navy sections */
+.problem-section,
+.focus-section {
+    width: 100vw;
+    position: relative;
+    left: 50%;
+    right: 50%;
+    margin-left: -50vw;
+    margin-right: -50vw;
+    padding-left: var(--container-padding);
+    padding-right: var(--container-padding);
+    box-sizing: border-box; /* ensures padding is included in width */
+}
+
+/* Ensure container doesn't overflow */
+.container {
+    max-width: 1280px;
+    width: 100%;
+    padding: 0 var(--container-padding);
+    margin: 0 auto;
+    box-sizing: border-box;
+}
+
+/* Fix countdown timer text overflow */
+.countdown-timer {
+    font-size: clamp(2rem, 8vw, 3.5rem); /* Responsive font size */
+    letter-spacing: 0.05em;
+    word-break: break-word;
+    line-height: 1.2;
+}
+
+/* Ensure all images are responsive */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Fix any potential overflow from cards */
+.phase-card,
+.testimonial-card,
+.pricing-card,
+.who-card,
+.instructor-card,
+.payment-section {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* Adjust countdown labels on very small screens */
+@media (max-width: 400px) {
+    .countdown-labels {
+        gap: 0.5rem;
+        font-size: 0.7rem;
+    }
+    .countdown-timer {
+        font-size: 1.8rem;
+    }
+}
+/* ===== COMPLETE OVERFLOW & ALIGNMENT FIX ===== */
+
+/* 1. Kill horizontal scroll */
+html, body {
+    overflow-x: hidden;
+    width: 100%;
+}
+
+/* 2. Redo full-width sections without negative margins */
+.problem-section,
+.focus-section {
+    width: 100vw;
+    position: relative;
+    left: 50%;
+    right: 50%;
+    margin-left: -50vw;
+    margin-right: -50vw;
+    padding-left: 0;  /* Remove padding from section – will be applied to inner containers */
+    padding-right: 0;
+}
+
+/* 3. Contain and center inner content */
+.problem-section .problem-grid,
+.focus-section .focus-grid,
+.focus-section .bonus-box {
+    max-width: 1280px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: var(--container-padding);
+    padding-right: var(--container-padding);
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* 4. Ensure focus grid items are fully visible */
+.focus-grid {
+    display: grid;
+    grid-template-columns: 1fr; /* Always single column on mobile – no cut-off */
+    gap: 1rem;
+    width: 100%;
+    max-width: 100%;
+}
+
+.focus-item {
+    font-size: 1rem;
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    width: 100%;
+    word-break: break-word; /* prevents long text from overflowing */
+}
+
+/* 5. Responsive: switch to 2 columns only when enough space */
+@media (min-width: 640px) {
+    .focus-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* 6. Fix countdown timer scaling */
+.countdown-timer {
+    font-size: clamp(2rem, 8vw, 3.5rem);
+    letter-spacing: 0.05em;
+    word-break: break-word;
+    line-height: 1.2;
+}
+
+/* 7. Ensure all cards and containers respect box-sizing */
+.phase-card,
+.testimonial-card,
+.pricing-card,
+.who-card,
+.instructor-card,
+.payment-section {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* 8. Extra small screen adjustments */
+@media (max-width: 400px) {
+    .countdown-labels {
+        gap: 0.5rem;
+        font-size: 0.7rem;
+    }
+    .countdown-timer {
+        font-size: 1.8rem;
+    }
+}
+</style>
+</head>
+<body>
+    <div class="container">
+        <!-- HEADER -->
+        <header class="header">
+            <div class="logo">
+                <!-- REPLACE WITH YOUR LOGO -->
+                <img src="your-logo.png" alt="The Unusual Creative">
+            </div>
+            <div class="batch-badge">BATCH 3</div>
+        </header>
+
+        <!-- HERO -->
+        <section class="hero">
+            <div class="hero-tagline">This Is Not Inspiration. This Is Formation.</div>
+            <h1>Build a Professional Design <span>System</span> in 21 Days. <span>No Laptop Required.</span></h1>
+            <p class="hero-subhead">A structured training that turns your smartphone into a creative powerhouse.</p>
+            <div class="quiet-authority">
+                <span>No laptop required. No prior experience needed. Just commitment.</span>
+            </div>
+            <a href="#enroll" class="btn">Enroll for Batch 3</a>
+        </section>
+
+        <!-- PROBLEM SECTION (NAVY) -->
+        <section class="problem-section">
+            <div class="problem-grid">
+                <div class="problem-content">
+                    <h2>The Problem Is Not Talent.<br>It Is <span>Training</span>.</h2>
+                    <p>Many aspiring designers fail not because they lack creativity, but because they lack structure. Free tutorials leave gaps. Scattered knowledge leads to frustration. You need a system that builds skill step by step.</p>
+                </div>
+                <div class="problem-image">
+                    <!-- IMAGE: person holding smartphone on desk with sketches -->
+                    <img src="https://images.unsplash.com/photo-1581291518633-83b4ebd1d83e?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Smartphone on desk with sketches">
+                </div>
+            </div>
+        </section>
+
+        <!-- SYSTEM INTRO -->
+        <section class="system-intro">
+            <h2 class="section-title navy">What Is the Smartphone Graphic Design Academy?</h2>
+            <p>A 21-day formation system designed to train you through daily execution, practical projects, and accountability. This is not a random tutorial class. This is guided transformation.</p>
+        </section>
+
+        <!-- TWO-PHASE SYSTEM -->
+        <section>
+            <h2 class="section-title navy" style="margin-bottom: 20px;">The Two-Phase Formation System</h2>
+            <div class="phase-grid">
+                <!-- Phase 1 -->
+                <div class="phase-card">
+                    <div class="phase-image">
+                        <img src="https://images.unsplash.com/photo-1586717791821-3f44a563fa4c?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Design tools flat lay">
+                    </div>
+                    <div class="phase-content">
+                        <div class="phase-number">Phase 1 • Weeks 1-2</div>
+                        <div class="phase-title">Foundation</div>
+                        <p>Design Principles, PixelLab Mastery, Visual Grammar</p>
+                        <ul class="phase-list">
+                            <li>Understand color, typography, composition</li>
+                            <li>Master PixelLab from beginner to advanced</li>
+                            <li>Build a designer's eye through practical exercises</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- Phase 2 -->
+                <div class="phase-card">
+                    <div class="phase-image">
+                        <img src="https://images.unsplash.com/photo-1581291518633-83b4ebd1d83e?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Brand mockup">
+                    </div>
+                    <div class="phase-content">
+                        <div class="phase-number">Phase 2 • Week 3</div>
+                        <div class="phase-title">Execution</div>
+                        <p>Client Systems, Branding, Mockups, Pricing</p>
+                        <ul class="phase-list">
+                            <li>Create professional mockups for any project</li>
+                            <li>Position yourself and attract clients</li>
+                            <li>Price your work confidently (with Pricing Panic book)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOCUS AREAS (HIGHLIGHTS) -->
+        <section class="focus-section">
+            <h2 class="section-title white" style="max-width: 1280px; margin: 0 auto;">Training Focus Areas</h2>
+            <div class="focus-grid">
+                <div class="focus-item">Pixellab — from beginner to advanced workflow</div>
+                <div class="focus-item">20 structured, step-by-step practical sessions</div>
+                <div class="focus-item">Professional design foundations</div>
+                <div class="focus-item">Client attraction & social positioning</div>
+                <div class="focus-item">Service pitching strategies</div>
+                <div class="focus-item">Professional mockup creation</div>
+                <div class="focus-item">Strategic pricing framework</div>
+                <div class="focus-item">Live Q&A Sessions</div>
+                <div class="focus-item">Access to Alumni Community</div>
+            </div>
+            <div class="bonus-box">
+                <strong style="color: var(--orange);">Exclusive Bonus:</strong> Access to the book <em>Pricing Panic</em> — a practical guide to pricing creative work correctly and avoiding undercharging.
+            </div>
+        </section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials">
+    <h2 class="section-title navy">What Previous Batches Are Saying</h2>
+    <div class="testimonial-grid">
+        
+        <!-- Testimonial 1 - Chidinma (formerly STGRAPHICS) -->
+        <div class="testimonial-card long">
+            <div class="testimonial-text">"You did an amazing job, breaking everything down in a way that was easy to understand, even for beginners like me. I'll say it exceeded my expectations.
+
+We covered so much during this training—from designing different types of professional flyers and book covers to creating mockups. What I really appreciated was that it wasn't just about design tools; you also taught us practical business tips.
+
+You taught us how to create a WhatsApp link for our business, how to position our products properly, and how to make them visible to potential clients using social media. The sessions were very practical and detailed, and you gave us the opportunity to learn at our own pace to make sure no one was left behind.
+
+I now feel more confident not just as a designer, but as a creative entrepreneur."</div>
+            <div class="testimonial-author">Chidinma</div>
+            <div class="testimonial-batch">Batch 2</div>
+        </div>
+
+        <!-- Testimonial 2 - Michael (formerly STGRAPHICS second message) -->
+        <div class="testimonial-card long">
+            <div class="testimonial-text">"The Smartphone Graphic Design Academy—what an incredible journey it has been. You are truly a gem.
+
+Your passion for teaching shines through in every single lesson. You explain everything so clearly and patiently, breaking down complex ideas into simple, step-by-step practical videos that even complete beginners like me could follow easily on our phones.
+
+The course content is top-notch. Starting with a solid introduction to PixelLab—which I had barely used before. Sincerely, I disliked Pixellab. When someone asked me last year if I use it to design, I told him no and started stating why I don't like using it. Not knowing that I was the one who didn't know how to use it. But you've made it easy for me with 20 hands-on practical design videos that built my skills progressively.
+
+Super useful modules on using AI as a designer, branding yourself professionally, building an online presence, ebook cover design, and so much more.
+
+Yes, there were some challenging parts—some techniques took extra practice, and juggling the lessons with my schedule wasn't always easy—but your encouragement, the live Q&A sessions, and the supportive fellow designers made it all manageable. I pushed through the tough spots and came out way more confident and skilled than I ever imagined.
+
+Thanks to this class, I can now create professional-looking designs right from my smartphone, attract better clients, and feel proud of my work."</div>
+            <div class="testimonial-author">Michael</div>
+            <div class="testimonial-batch">Batch 3</div>
+        </div>
+
+        <!-- Testimonial 3 - Deborah (58 days review) -->
+        <div class="testimonial-card">
+            <div class="testimonial-text">"It was an immense pleasure working with you. During the last 58 days I found you to be an outstanding coach with immense knowledge, easily approachable, friendly, and most importantly a lady of character. Your use of questioning techniques demonstrates a remarkable ability to engage students actively. Your commitment to student success is evident in the individualized attention and support you give to each of us.
+
+Thank you very much."</div>
+            <div class="testimonial-author">Deborah</div>
+            <div class="testimonial-batch">Batch 2</div>
+        </div>
+
+        <!-- Testimonial 4 - Praise (I thought of giving up) -->
+        <div class="testimonial-card">
+            <div class="testimonial-text">"Taking this graphic design class was a journey for me. At some point, I thought of giving up. Some things felt confusing, and I wasn't sure if I was improving. But your efforts, guidance, and encouragement helped me keep going.
+
+The class was not about pressure. It was about learning step by step and understanding design properly. Now I see my growth clearly. I am more confident and more intentional with my work.
+
+Thank you for not giving up on me, even when I thought giving up was the only option. You are indeed a good coach. Continue to excel in your creativity."</div>
+            <div class="testimonial-author">Praise</div>
+            <div class="testimonial-batch">Batch 3</div>
+        </div>
+
+        <!-- Testimonial 5 - Chibuzo (The long heartfelt one) -->
+        <div class="testimonial-card long">
+            <div class="testimonial-text">"When people say that there aren't many good people on earth, I stand against it. The truth is, good people still exist—it just takes time to find them.
+
+The first class I registered for online was the Phenomenal Writer's Academy. Through the hands of a good woman, I graduated. While in the class, our coach asked everyone to state what else we want to learn online, and that was when I made it known to her that I was an aspiring designer.
+
+From the day I told her, she told me to start saving up money to register if I was really interested. Little by little, I saved what I could. The flyer came out—The Unusual Creatives 1.0. The visual of the flyer alone was something else that motivated me to save more for the class. As God would have it, I saved up the required fee and paid for the class.
+
+Challenges came. When I first told my friends about it, most of them insulted me, telling me I didn't know what to do with money. I ignored them. I believed the results would speak for themselves.
+
+We later kicked off the class, and everything was flowing smoothly—but along the way, more challenges came. The only phone I had got spoilt right in the middle of the class. Heartbroken, I was. I thought I had lost it all. By then, I had already started practicing some little things I learned from the class. Each time I tried something out, I showed it to my dad, and he would always say, 'Keep it up.'
+
+When this incident happened, I had to meet him again and plead with him for another phone. I made him see reasons why I needed one—and among the reasons was to upgrade my design skills.
+
+It took months. I thought I had lost it all. I was already thinking how to ever reach out to Coach Maureen and explain things to her in a way she would understand.
+
+After two to three months of disturbing my dad, he got me a new phone—a better one this time around. And that was the beginning of a new journey.
+
+With doubt, I reached out to our able coach, explained things to her—and by then, the class had already graduated. To my greatest surprise, she accepted me back. This alone is a quality of a good leader. I almost cried that day. Not everyone could ever do this. If it were another person, 'oyo' could have been my case.
+
+The Unusual Creatives 2.0 badge later came out, and we embarked on what seemed like a new journey. The trainings, the theories, practicals—all meant a lot to me. The fact that I learned many other things apart from design and met a lot of amazing personalities also meant a lot.
+
+I can really say it out loud that this class was worth more than the fee. Because I've also bought courses that weren't as valuable as this class was.
+
+The friends that insulted me are now applauding my designs—and the best part, their parents turn out to be my clients. And I can give good numbers—friends who want to be designers and parents who want their kids to learn design too. They've been talking to me about it.
+
+Ma'am Maureen was more than a coach. She was like a nursing mother who was ever ready to listen to her infant.
+
+I'll forever be grateful for getting to know an amazing personality like you. Thank you so much."</div>
+            <div class="testimonial-author">Chibuzo</div>
+            <div class="testimonial-batch">Batch 2</div>
+        </div>
+
+        <!-- Testimonial 6 - Quick one from earlier -->
+        <div class="testimonial-card">
+            <div class="testimonial-text">"Before this course, I only designed for fun. Now I confidently charge clients and understand what I'm doing."</div>
+            <div class="testimonial-author">Femi</div>
+            <div class="testimonial-batch">Batch 2</div>
+        </div>
+
+    </div>
+</section>
+        <!-- WHO IT'S FOR -->
+        <section>
+            <h2 class="section-title navy">Who This Program Is For</h2>
+            <div class="who-grid">
+                <div class="who-card">
+                    <h3>Students without laptops</h3>
+                    <p>Your phone is all you need. We'll show you how to turn it into a professional design studio.</p>
+                </div>
+                <div class="who-card">
+                    <h3>Aspiring designers ready to monetize</h3>
+                    <p>Learn the skills + the business side. Start charging for your work with confidence.</p>
+                </div>
+                <div class="who-card">
+                    <h3>Creatives transitioning into design</h3>
+                    <p>Already creative? This program gives you the technical foundation to pivot.</p>
+                </div>
+                <div class="who-card">
+                    <h3>Tired of free content without structure</h3>
+                    <p>Stop the endless scrolling. Follow a proven path to real results in 21 days.</p>
+                </div>
+                <div class="who-card">
+                   <h3>When do classes start?</h3>
+                   <p>May the 3rd 2026</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- PRICING + ENROLLMENT -->
+        <section id="enroll">
+            <h2 class="section-title navy">Investment</h2>
+            <div class="pricing-cards">
+                <div class="pricing-card">
+                    <div class="pricing-period">Early Enrollment</div>
+                    <div class="pricing-price">₦7,000</div>
+                    <div class="pricing-usd">($5.18)</div>
+                    <div class="pricing-dates">March 15 – April 20</div>
+                    <a href="https://selar.com/6516p8578d" class="btn btn-outline" style="width: 100%; text-align: center;">Enroll Now</a>
+                </div>
+                <div class="pricing-card featured">
+                    <div class="pricing-period">Standard Enrollment</div>
+                    <div class="pricing-price">₦12,000</div>
+                    <div class="pricing-usd">($8.88)</div>
+                    <div class="pricing-dates">April 20 – May 8</div>
+                    <a href="https://selar.com/b829w8yi79" class="btn" style="width: 100%; text-align: center;">Enroll Now</a>
+                </div>
+            </div>
+            <p style="color: #6B7280;">Limited slots available to maintain training quality.</p>
+
+            <!-- COUNTDOWN -->
+            <div class="countdown-container" id="countdown">
+                <div class="countdown-title">Early Enrollment Ends In</div>
+                <div class="countdown-timer" id="timer">14 : 08 : 42 : 19</div>
+                <div class="countdown-labels">
+                    <span>Days</span>
+                    <span>Hours</span>
+                    <span>Minutes</span>
+                    <span>Seconds</span>
+                </div>
+            </div>
+
+            <!-- PAYMENT SECTION -->
+            <div id="payment" style="scroll-margin-top: 100px;">
+                <div class="payment-section">
+                    <h3 class="payment-title">Complete Your Enrollment</h3>
+                    
+                    <!-- Selar -->
+                    <div style="margin-bottom: 40px;">
+                        <p style="font-size: 18px; margin-bottom: 16px; color: var(--navy); font-weight: 500;">Pay instantly with Selar (card/bank/USSD):</p>
+                        <a href="https://selar.com/6516p8578d" target="_blank" class="btn" style="width: 100%; text-align: center; background-color: #4A154B; margin-bottom: 8px;">Pay with Selar</a>
+                        <p style="color: #6B7280; font-size: 14px;">Secure payment. Instant access after payment.</p>
+                    </div>
+
+                    <!-- Bank Transfer -->
+                    <div style="border-top: 1px solid #E5E7EB; padding-top: 32px;">
+                        <p style="font-size: 18px; margin-bottom: 16px; color: var(--navy); font-weight: 500;">Pay via bank transfer:</p>
+                        <div class="bank-details">
+                            <p><strong style="color: var(--navy);">Bank:</strong> OPAY </p>
+                            <p><strong style="color: var(--navy);">Account Name:</strong> Abonyi Maureen Ifenyiwa</p>
+                            <p><strong style="color: var(--navy);">Account Number:</strong> 9035086819</p>
+                        </div>
+
+                        <!-- WhatsApp Redirect -->
+                        <div class="whatsapp-box">
+                            <p style="font-size: 20px; font-weight: 600; margin-bottom: 16px; color: var(--navy);">✅ After Payment</p>
+                            <p style="margin-bottom: 24px;">Send proof of payment on WhatsApp to complete enrollment:</p>
+                            <a href="https://wa.me/2349071661318?text=I%20just%20paid%20for%20Batch%203%20of%20Smartphone%20Graphic%20Design.%20Here%20is%20my%20proof%20of%20payment.%20Please%20grant%20me%20access." 
+                               target="_blank" 
+                               class="btn btn-whatsapp" 
+                               style="width: 100%; text-align: center;">
+                                Send Proof on WhatsApp
+                            </a>
+                            <p style="color: #6B7280; font-size: 14px; margin-top: 16px;">Clicking this opens WhatsApp with a prefilled message. Just attach your receipt and send.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- INSTRUCTOR -->
+        <section>
+            <h2 class="section-title navy">About the Instructor</h2>
+            <div class="instructor-card">
+                <div class="instructor-content">
+                    <div class="instructor-name">Abonyi Maureen Stella-Maris</div>
+                    <div class="instructor-title">Creative Director, The Unusual Creative</div>
+                    <div class="instructor-bio">
+                        <p>Graphic designer, coach, speaker, and author of <strong style="color: var(--red);">Pricing Panic</strong>. She has trained multiple batches of smartphone designers and helped beginners build confidence, skill, and monetizable creative systems.</p>
+                        <p style="margin-top: 24px;">Batch 3 is a refined evolution of her proven training framework.</p>
+                    </div>
+                </div>
+                <div class="instructor-image">
+                    <!-- REPLACE WITH MAUREEN'S PHOTO -->
+                    <img src="maureen-photo.jpg" alt="Abonyi Maureen Stella-Maris">
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section>
+            <h2 class="section-title navy">Frequently Asked Questions</h2>
+            <div class="faq-grid">
+                <div>
+                    <div class="faq-question">Do I need a laptop?</div>
+                    <div class="faq-answer">No. Everything is taught using only your smartphone. That's the entire point of this program.</div>
+                </div>
+                <div>
+                    <div class="faq-question">What if I have no design experience?</div>
+                    <div class="faq-answer">Perfect. The program is structured for complete beginners. You'll progress step by step.</div>
+                </div>
+                <div>
+                    <div class="faq-question">How long do I have access?</div>
+                    <div class="faq-answer">Lifetime access to all materials. The community remains open.</div>
+                </div>
+                <div>
+                    <div class="faq-question">What happens after I pay?</div>
+                    <div class="faq-answer">You'll be added to the Telegram group and WhatsApp broadcast list immediately after sending proof of payment.</div>
+                </div>
+            </div>
+        </section>
+        <!-- FINAL CTA -->
+        <section class="final-cta">
+            <h2>This program is not designed for spectators.</h2>
+            <p>It is for disciplined learners ready to develop professional skill within 21 focused days. Enrollment closes once capacity is reached.</p>
+            <a href="https://selar.com/6516p8578d" class="btn" style="font-size: 20px; padding: 20px 60px;">Secure Your Position in Batch 3</a>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="footer">
+            <div>© 2026 The Unusual Creative. All rights reserved.</div>
+            <div>Batch 3 · Smartphone Graphic Design Academy</div>
+        </footer>
+    </div>
+
+    <!-- COUNTDOWN TIMER SCRIPT -->
+    <script>
+        const countDownDate = new Date("April 20, 2026 23:59:59").getTime();
+        const x = setInterval(function() {
+            const now = new Date().getTime();
+            const distance = countDownDate - now;
+            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+            document.getElementById("timer").innerHTML = 
+                (days < 10 ? "0" + days : days) + " : " + 
+                (hours < 10 ? "0" + hours : hours) + " : " + 
+                (minutes < 10 ? "0" + minutes : minutes) + " : " + 
+                (seconds < 10 ? "0" + seconds : seconds);
+            if (distance < 0) {
+                clearInterval(x);
+                document.getElementById("timer").innerHTML = "00 : 00 : 00 : 00";
+            }
+        }, 1000);
+    </script>
+</body>
+</html>
